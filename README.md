@@ -2,7 +2,7 @@
 
 English | [中文](#中文)
 
-Agent skills for math writing and scientific computing (proofs, decision records, numerical principles and review, benchmarking, and mutation testing), written by [Xiang Shi](https://github.com/xshi19), who uses them daily for papers and numerical code.
+Agent skills for math writing and scientific computing (proofs, decision records, numerical principles and review, benchmarking, and mutation testing), plus a short interview before non-trivial work, written by [Xiang Shi](https://github.com/xshi19), who uses them daily for papers and numerical code.
 
 Each skill is a folder with a `SKILL.md` in the open [Agent Skills](https://agentskills.io/specification) format. Cursor is the main target. Codex and Claude Code load the same files.
 
@@ -70,6 +70,12 @@ Keep project skills in `.agents/skills`. Cloud Agent sync copies `~/.cursor/skil
 |---|---|---|
 | [`decision-records`](skills/decision-records/SKILL.md) | Records the choice, the alternatives, who decided, and when to reopen it, or finds the record that already governs the design. [Template](skills/decision-records/references/template.md). | Recording a consequential choice or an inconclusive alternative, or checking prior decisions before a design change. |
 
+### Planning
+
+| Skill | What it does | When it triggers |
+|---|---|---|
+| [`interview-me`](skills/interview-me/SKILL.md) | Looks up the facts first, then asks at most three questions a round, each with a recommended answer the user can accept with "好". Writes a short brief to correct before work starts. A deep mode runs only when asked for. | Before a big feature, a design change, or a task whose direction is unclear, or when asked to "interview me". |
+
 ### Numerical work
 
 The seven principles and `benchmarking` are invoke-only. `mutation-testing` and `numerical-review` can also be selected from their descriptions. Backend notes (JAX, PyTorch CUDA) live in `references/` and are read only when a skill says so.
@@ -111,7 +117,7 @@ Invoke-only skills set `disable-model-invocation: true` and `agents/openai.yaml`
 
 ## 中文
 
-面向数学写作和科学计算的 Agent Skills（证明、决策记录、数值原则与审查、基准测试、变异测试）。作者 [Xiang Shi](https://github.com/xshi19) 写论文和数值代码时每天在用。
+面向数学写作和科学计算的 Agent Skills（证明、决策记录、数值原则与审查、基准测试、变异测试），外加一个开工前的简短提问。作者 [Xiang Shi](https://github.com/xshi19) 写论文和数值代码时每天在用。
 
 每个技能是一个带 `SKILL.md` 的目录，遵循开放的 [Agent Skills](https://agentskills.io/specification) 格式。主要给 Cursor 用。Codex 和 Claude Code 加载同一份文件。
 
@@ -177,6 +183,12 @@ Claude Code 读项目里的 `.claude/skills`，以及用户目录 `~/.claude/ski
 | 技能 | 做什么 | 何时触发 |
 |---|---|---|
 | [`decision-records`](skills/decision-records/SKILL.md) | 记下选择、备选方案、谁有权决定、何时可以重开，或找回已经生效的记录。[模板](skills/decision-records/references/template.md)。 | 记录重要决策或尚无结论的方案，或在改设计之前核对已有决策。 |
+
+#### 规划
+
+| 技能 | 做什么 | 何时触发 |
+|---|---|---|
+| [`interview-me`](skills/interview-me/SKILL.md) | 先自己查清事实，再每轮最多问三个问题，每题带推荐答案，回“好”即采纳；写一份简短 brief 给用户改，改完才开工。只有用户要求时才进入深问模式。 | 大功能、设计改动、方向不清的任务开工前，或用户说“先问我”时。 |
 
 #### 数值工作
 

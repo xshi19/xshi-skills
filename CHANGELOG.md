@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Planning: `interview-me` asks a few questions with recommended answers before non-trivial work
+
 ## 0.1.0 — 2026-11-14
 
 Initial public release.
