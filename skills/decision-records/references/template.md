@@ -4,11 +4,11 @@ recorded: unknown           # date this record was written; keep unknown if unkn
 decided: unknown            # date of the decision itself; pending or unknown if not established
 authority: "<role>; <source and date, or: session-reported, no durable source>; <confirmed | unconfirmed>"
 reopen-when: "<condition, or none identified>"
-supersedes: []              # IDs this record replaces, whole or in part
-superseded-by: []           # IDs that replace this record, whole or in part
+supersedes: []              # quoted ID strings this record replaces, whole or in part, e.g. ["0007"]
+superseded-by: []           # quoted ID strings that replace this record, whole or in part, e.g. ["0012"]
 ---
 
-# <Short title: the problem and the chosen option>
+# <Short title: the problem and the chosen option, or the rejected or inconclusive outcome>
 
 ## Context and Problem Statement
 
@@ -22,7 +22,7 @@ superseded-by: []           # IDs that replace this record, whole or in part
 
 ## Decision Outcome
 
-Chosen option: "<chosen option>", because <justification>.
+Chosen option: "<chosen option, or none (rejected / inconclusive)>", because <justification>.
 
 ### Consequences
 

@@ -10,7 +10,7 @@ license: MIT
 
 - Search canonical decisions and topical rationale by subsystem, mechanism, and synonyms; follow supersession links, scope, and reopening conditions. Recency does not confer authority; obsolete history is not a veto.
 - If pstack is installed, run `why` first when asked why a formula or design was chosen to find the existing record.
-- An accepted record binds new work; a proposed one does not. If a change conflicts with an accepted record, name the conflict: follow the record, or propose a replacement and wait for the responsible authority. Never silently violate or override it.
+- An accepted record binds new work; a proposed one does not. When a record is only partly superseded, its unreplaced scope stays binding until that scope is itself superseded. If a change conflicts with an accepted record, name the conflict: follow the record, or propose a replacement and wait for the responsible authority. Never silently violate or override it.
 - Before opening or finalizing a PR that changes architecture, check the records for each touched subsystem or domain.
 
 ## Format
