@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Planning: `interview-me` asks a few questions with recommended answers before non-trivial work
+- Review: `review-triage` checks review findings against the contract, triages them before fixing, caps review-fix rounds, and records rejected or deferred findings
 
 ## 0.1.0 — 2026-11-14
 

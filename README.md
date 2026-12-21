@@ -76,6 +76,12 @@ Keep project skills in `.agents/skills`. Cloud Agent sync copies `~/.cursor/skil
 |---|---|---|
 | [`interview-me`](skills/interview-me/SKILL.md) | Looks up the facts first, then asks at most three questions a round, each with a recommended answer the user can accept with "好". Writes a short brief to correct before work starts. A deep mode runs only when asked for. | Before a big feature, a design change, or a task whose direction is unclear, or when asked to "interview me". |
 
+### Review
+
+| Skill | What it does | When it triggers |
+|---|---|---|
+| [`review-triage`](skills/review-triage/SKILL.md) | Checks review findings against the contract before any fix: requires the cited clause, a smallest reproduction, and a user-impact path; classifies each finding with an accept, reject, or defer recommendation; caps review-fix loops at 2 rounds; and records rejected or deferred findings. | An AI or human reviewer reports findings on a change, before applying review fixes, or when review rounds keep adding work. |
+
 ### Numerical work
 
 The seven principles and `benchmarking` are invoke-only. `mutation-testing` and `numerical-review` can also be selected from their descriptions. Backend notes (JAX, PyTorch CUDA) live in `references/` and are read only when a skill says so.
@@ -189,6 +195,12 @@ Claude Code 读项目里的 `.claude/skills`，以及用户目录 `~/.claude/ski
 | 技能 | 做什么 | 何时触发 |
 |---|---|---|
 | [`interview-me`](skills/interview-me/SKILL.md) | 先自己查清事实，再每轮最多问三个问题，每题带推荐答案，回“好”即采纳；写一份简短 brief 给用户改，改完才开工。只有用户要求时才进入深问模式。 | 大功能、设计改动、方向不清的任务开工前，或用户说“先问我”时。 |
+
+#### 审查
+
+| 技能 | 做什么 | 何时触发 |
+|---|---|---|
+| [`review-triage`](skills/review-triage/SKILL.md) | 动手修复前先对照契约核对审查意见：要求给出所引用的条款、最小复现和用户影响路径；给每条意见分类并给出接受、拒绝或推迟的建议；审查加修复最多 2 轮；记下被拒绝或推迟的意见。 | AI 或人工审查对改动提出意见时、应用审查修复之前，或审查轮次不断追加工作时。 |
 
 #### 数值工作
 
