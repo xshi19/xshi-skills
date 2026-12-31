@@ -15,7 +15,7 @@ If the project has its own design or style rules, those rules win over this skil
 - Drive animations with CSS or the Web Animations API instead of a per-frame `requestAnimationFrame` loop. `requestAnimationFrame` runs on the main thread, and Safari limits it to 60 fps. See [Motion's web animation performance tier list](https://motion.dev/magazine/web-animation-performance-tier-list) and [The expensive main thread](https://kciter.so/posts/the-expensive-main-thread/en/).
 - Prefer HTML and SVG to canvas where they are sufficient.
 - If you use canvas, redraw immediately after every resize. Setting `width` or `height` clears the canvas and causes a flash otherwise.
-- Keep canvas sharp on high-DPI screens: set its pixel dimensions to its CSS size multiplied by `window.devicePixelRatio`. Watch for changes with `window.matchMedia` on the current resolution, since zooming or moving the window to another display changes the ratio; reapply the size and redraw when it changes.
+- Keep canvas sharp on high-DPI screens: set its pixel dimensions to its CSS size multiplied by `window.devicePixelRatio`. Zooming or moving the window to another display changes the ratio. Watch for this with a `window.matchMedia` query on the current resolution; when it fires, reapply the size, redraw, and register a new query for the new ratio, because the old query will not fire again.
 - Use `IntersectionObserver` to pause animations while they are offscreen and resume them when they return.
 
 ## Interaction and layout
