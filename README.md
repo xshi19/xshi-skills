@@ -82,6 +82,12 @@ Keep project skills in `.agents/skills`. Cloud Agent sync copies `~/.cursor/skil
 |---|---|---|
 | [`review-triage`](skills/review-triage/SKILL.md) | Checks review findings against the contract before any fix: requires the cited clause, a smallest reproduction, and a user-impact path; classifies each finding with an accept, reject, or defer recommendation; caps review-fix loops at 2 rounds; and records rejected or deferred findings. | An AI or human reviewer reports findings on a change, before applying review fixes, or when review rounds keep adding work. |
 
+### Interactive explainers
+
+| Skill | What it does | When it triggers |
+|---|---|---|
+| [`interactive-explainers`](skills/interactive-explainers/SKILL.md) | Gives rules for smooth, responsive, accessible web explainers: animation and canvas, interaction and layout, accessibility, and performance debugging. Uses native web APIs by default and defers to the project's own design rules. | Creating, changing, or reviewing a web page with sliders, draggable visuals, diagrams, or animations that explain a concept. |
+
 ### Numerical work
 
 The seven principles and `benchmarking` are invoke-only. `mutation-testing` and `numerical-review` can also be selected from their descriptions. Backend notes (JAX, PyTorch CUDA) live in `references/` and are read only when a skill says so.
@@ -201,6 +207,12 @@ Claude Code 读项目里的 `.claude/skills`，以及用户目录 `~/.claude/ski
 | 技能 | 做什么 | 何时触发 |
 |---|---|---|
 | [`review-triage`](skills/review-triage/SKILL.md) | 动手修复前先对照契约核对审查意见：要求给出所引用的条款、最小复现和用户影响路径；给每条意见分类并给出接受、拒绝或推迟的建议；审查加修复最多 2 轮；记下被拒绝或推迟的意见。 | AI 或人工审查对改动提出意见时、应用审查修复之前，或审查轮次不断追加工作时。 |
+
+#### 交互式讲解
+
+| 技能 | 做什么 | 何时触发 |
+|---|---|---|
+| [`interactive-explainers`](skills/interactive-explainers/SKILL.md) | 给出制作流畅、适配各种屏幕、无障碍的网页讲解内容的规则，涵盖动画与 canvas、交互与版式、无障碍和性能调试。默认使用原生 Web API，项目自己的设计规则优先。 | 创建、修改或审查用滑块、可拖动图形、示意图或动画来解释概念的网页时。 |
 
 #### 数值工作
 
