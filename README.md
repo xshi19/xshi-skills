@@ -44,7 +44,7 @@ A symlink (`ln -s`) stays current when you `git pull` the clone.
 
 ### skills CLI
 
-This layout works with the [skills CLI](https://github.com/vercel-labs/skills) (Node.js 22.20 or later):
+This layout works with the [skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
 npx skills add xshi19/xshi-skills
@@ -170,7 +170,7 @@ cp -R /path/to/xshi-skills/skills/math-writing .agents/skills/
 
 #### skills CLI
 
-本仓库的 `skills/<名称>/SKILL.md` 布局可用 [skills CLI](https://github.com/vercel-labs/skills)（需要 Node.js 22.20 或更高版本）：
+本仓库的 `skills/<名称>/SKILL.md` 布局可用 [skills CLI](https://github.com/vercel-labs/skills)：
 
 ```bash
 npx skills add xshi19/xshi-skills
